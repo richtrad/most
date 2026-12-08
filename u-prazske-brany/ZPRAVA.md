@@ -1,6 +1,6 @@
 # U Pražské brány (Am Prager Tor): zpráva o 3D modelu ulice a jeho pramenech
 
-Projekt MOST, GRAFIT FIT ČVUT, 29. 10. 2026. Geometrie a stránka: Claude (Anthropic); textury doplňuje Codex. Web: https://grafitctu.github.io/most/u-prazske-brany/
+Projekt MOST, GRAFIT FIT ČVUT, 8. 12. 2026. Geometrie a stránka: Claude (Anthropic); textury doplňuje Codex. Web: https://richtrad.github.io/most/u-prazske-brany/
 
 Stav: ve 3D je 6 z 6 modelovaných budov. Model ulice (GLB) je k dispozici.
 
@@ -69,7 +69,7 @@ Pracovní složka: F:\MOST\output\u_prazske_brany_street_claude_2026-10-23\ (dom
 
 - **449 a 495: šířky parcel v GIS proti plánům.** GIS dává domu 449 jen 12,0 m do ulice a 10,9 m do Fučíkových sadů, plán F. Griesbacha z roku 1891 kótuje 15,00 × 17,50 m; dům 495 má v GIS 7,6 m, plán portálu z roku 1930 i zaměření z roku 1972 dávají 5,83 m. Součet západní řady (46,6 m) v GIS souhlasí, posunuté jsou jen dělicí zdi, a tak dům 250 dostává zbytek 25,8 m. Kanonický GIS zůstává beze změny.
 
-- **249: zaměřené průčelí je 7,65 m široké, GIS bok 12,46 m.** List „PRŮČELÍ 1:50, V. Novák 1974“ má stejné měřítko skenu jako list domu 449 (145 px/m), takže zaměřená dvouosá fasáda s volutovým štítem je 7,65 m široká; GIS i náčrt střech dávají jižnímu boku 12,5–13 m. Fotografie z roku 1974 navíc ukazují tři štíty (malý severní, střední nad dvouosou částí uliční fasády a velký na jižní fasádě). Model klade zaměřenou jednotku od nároží na jižní fasádu a její skladbu používá i pro štítovou část uliční fasády; zbytek a osy uliční fasády jsou hypotéza.
+- **249: Novákův list je celá jižní fasáda.** List „PRŮČELÍ 1:50, V. Novák 1974“ jsme nejprve četli při měřítku listu 449 (145 px/m) jako 7,65 m širokou jednotku a umístili ji od nároží. Výzkum Codexu (15. 11. 2026) ukázal podle půdorysu O. Horákové 1973 (grafické měřítko: krátká strana ~13 m) a fotografie 1974, že list zachycuje celou jižní stěnu 12,46 m (GIS) se dvěma osami až k jihovýchodnímu rohu. Revize r2 (8. 12. 2026) proto rozkládá obě osy na celou šířku se štítem uprostřed; svislé míry zůstávají podle fotografie (okap 10,8 m), protože poměr stran listu (1,36) fotografii neodpovídá – svislé měřítko listu je otevřená otázka. Osy uliční fasády zůstávají hypotéza.
 
 - **250: zadní část podle GIS, nebo podle náčrtu.** GIS polygon je hlubší v jižní polovině u domu 495, náčrt střech KSPPOP kreslí zadní křídlo s dvorkem naopak u náměstí. Model drží GIS: hlavní blok 8,5 m hluboký a nízký jižní přístavek s pultovou střechou; tři volská oka do náměstí z náčrtu nejsou modelována.
 
@@ -104,7 +104,7 @@ Případy, kdy si prameny odporují (plán proti fotografii, GIS proti plánu, c
 | 495 | Z | úzký dům s řeznictvím a štítem do ulice | – | 2 + štít | 5,8 × 8,6 | r1 | 26 | zatím bez textur |
 | 449 | Z | nárožní dům u Fučíkových sadů s krámy a balkonem | částečně hypotéza | 2 + štít | 17,5 × 8,2 | r1 | 45 | bez textur (částečně hypotéza – jen prosté materiály) |
 | 247 | V | spojený nárožní dům u náměstí s portálem a balkonem | částečně hypotéza | 2 | 27,3 × 8,3 | r1 | 34 | bez textur (částečně hypotéza – jen prosté materiály) |
-| 249 | V | třípodlažní nárožní dům u Rybalkovy se třemi štíty | částečně hypotéza | 3 + štíty | 20,0 × 10,8 | r1 | 56 | bez textur (částečně hypotéza – jen prosté materiály) |
+| 249 | V | třípodlažní nárožní dům u Rybalkovy se třemi štíty | částečně hypotéza | 3 + štíty | 20,0 × 10,8 | r2 | 56 | bez textur (částečně hypotéza – jen prosté materiály) |
 
 ## Domy jednotlivě
 
@@ -314,13 +314,13 @@ Případy, kdy si prameny odporují (plán proti fotografii, GIS proti plánu, c
 
 ### Čp. 249: třípodlažní nárožní dům u Rybalkovy se třemi štíty
 
-> **Upozornění – částečně hypotéza:** Jižní dvouosá štítová fasáda je zaměřena (1974) a fotografována; uliční fasáda a zadní křídlo jsou odvozeny ze šikmých fotografií a náčrtu – osy a výšky jsou hypotéza.
+> **Upozornění – částečně hypotéza:** Jižní dvouosá štítová fasáda je zaměřena (1974) a fotografována, její šířka 12,46 m je z GIS a půdorysu 1973; uliční fasáda a zadní křídlo jsou odvozeny ze šikmých fotografií a náčrtu – osy a výšky jsou hypotéza.
 
 - Nárožní dům na východní straně ulice u Rybalkovy (Mechanika, Elektroopravna); karty KSPPOP 1965–1975 popisují nároží z Rybalkovy, bok do Rybalkovy i zadní křídlo. Zaměření V. Nováka z roku 1974 kreslí dvouosou štítovou fasádu 7,65 m širokou, GIS dává jižnímu boku 12,46 m – rozpor je zapsán v knize nesouladů.
 - Prameny: zaměření V. Nováka 1974 PRŮČELÍ 1:50 (cp_249_012) a půdorys přízemí O. Horákové 1973 (cp_249_006), projekty C. Hinkeho 1898–1928 pro dvorní křídlo, fotografie cp_249_001 (~1974 nároží z Rybalkovy; ~1965 Šejner), cp_249_002 (1974, VI 1975), cp_249_003 (X 1975 detail glazovaných cihel), cp_249,449_001 (~1960), náčrt střech KSPPOP 249/2, GIS půdorys 335
 - Střecha: valbová střecha s hřebenem rovnoběžným s ulicí, valba k Rybalkově s velkým volutovým štítem, štítová zeď k 247, malý štít na severním konci a střední štít nad dvouosou částí uliční fasády, třípodlažní dvorní křídlo kolmo vzadu
-- GIS budova 335 (popisek 249); geometrie revize r1, 1158 polygonů.
-- Hypotézy: Novákova jednotka 7,65 m umístěna od nároží na jižní fasádě a její skladba převzata i pro štítovou část uliční fasády; zbytek jižní stěny (4,8 m) je hypotéza; osy uliční fasády (7) odhad ze šikmých snímků ±0,7 m; tři štíty zjednodušeny na trojúhelníky; voluty a štítová okénka jsou textura; zadní třípodlažní křídlo není v GIS – poloha podle náčrtu, výšky podlaží podle řezů Hinke; sklon střechy 28° a hřeben 14,3 m odhad
+- GIS budova 335 (popisek 249); geometrie revize r2, 1128 polygonů.
+- Hypotézy: Novákův list PRŮČELÍ 1974 je podle výzkumu Codexu (15. 11. 2026) celá jižní fasáda 12,46 m (GIS, půdorys Horákové 1973): v revizi r2 (8. 12. 2026) jsou obě osy rozloženy na celou šířku a štít je uprostřed; dřívější jednotka 7,65 m od nároží a třetí osa zrušeny. Poměr stran listu (1,36) neodpovídá fotografii (~1,0), proto zůstávají svislé míry podle fotografie (okap 10,8 m) a svislé měřítko listu je otevřená otázka; osy uliční fasády (7) odhad ze šikmých snímků ±0,7 m; tři štíty zjednodušeny na trojúhelníky; voluty a štítová okénka jsou textura; zadní třípodlažní křídlo není v GIS – poloha podle náčrtu, výšky podlaží podle řezů Hinke; sklon střechy 28° a hřeben 14,3 m odhad
 
 | Příloha | Typ | SHA-256 (12 znaků) |
 |---|---|---|

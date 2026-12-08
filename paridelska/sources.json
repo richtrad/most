@@ -465,7 +465,7 @@
  "models/paridelska_street.glb": {
   "source": "F:\\MOST\\output\\paridelska_street_claude_2026-10-29\\street_r1\\paridelska_street.glb",
   "note": "street assembly (assemble_street.py), no packed images",
-  "sha256": "17f7080caf1333e190d1b05396ceafb267cbb5921be3376928d5da5d9ce42e09"
+  "sha256": "eadb216a7332f5fa98682b38fa9ab8a9d8cca4a7c4be9b4f738b0c38a957ae3b"
  },
  "assets/renders/oblique_villas_from_NW.jpg": {
   "source": "F:\\MOST\\output\\paridelska_street_claude_2026-10-29\\street_r1\\renders\\oblique_villas_from_NW.png"
@@ -849,101 +849,6 @@
    900
   ]
  },
- "assets/src/f6b366085459a077.jpg": {
-  "source": "cp_421_001.jpg",
-  "tags": [],
-  "source_sha256": "f6b366085459a077f8a2b5ec15431bb26fd065f9c814b75dd2f0dcaa78273dfd",
-  "note": "downscaled to 900 px (database attachment, read only)",
-  "size": [
-   900,
-   506
-  ]
- },
- "assets/src/45355e765bcc2dc8.jpg": {
-  "source": "cp_421_001.jpg",
-  "tags": [
-   "PHOTO",
-   "BW"
-  ],
-  "source_sha256": "45355e765bcc2dc820e6295599561bb5cade3336e6a8d9708730422e60acced3",
-  "note": "downscaled to 900 px (database attachment, read only)",
-  "size": [
-   900,
-   668
-  ]
- },
- "assets/src/d081292574740350.jpg": {
-  "source": "cp_421_001.jpg",
-  "tags": [],
-  "source_sha256": "d0812925747403500ffd42ad094a7c517c2b4a2d1f5a5ebf3fbf281824e47b8c",
-  "note": "downscaled to 900 px (database attachment, read only)",
-  "size": [
-   900,
-   506
-  ]
- },
- "assets/src/af92604a2bd0c03c.jpg": {
-  "source": "cp_421_001.jpg",
-  "tags": [
-   "CARD",
-   "BW"
-  ],
-  "source_sha256": "af92604a2bd0c03c80ae05c72aed7f526951fe7d5e27ef650bd9786298928bd9",
-  "note": "downscaled to 900 px (database attachment, read only)",
-  "size": [
-   654,
-   900
-  ]
- },
- "assets/src/52d6bb1ad703e13c.jpg": {
-  "source": "cp_421_001.jpg",
-  "tags": [
-   "CARD",
-   "BW"
-  ],
-  "source_sha256": "52d6bb1ad703e13c6e649de3c832d40ebc837deb6f4c4c627b628bace3ea7f85",
-  "note": "downscaled to 900 px (database attachment, read only)",
-  "size": [
-   654,
-   900
-  ]
- },
- "assets/src/441e66a3fa80b4ae.jpg": {
-  "source": "cp_421_001.jpg",
-  "tags": [
-   "PHOTO",
-   "BW"
-  ],
-  "source_sha256": "441e66a3fa80b4aeb953436a9933cf5135f493cb433df8ab490eeb9602034043",
-  "note": "downscaled to 900 px (database attachment, read only)",
-  "size": [
-   651,
-   900
-  ]
- },
- "assets/src/4fa474a828aacc99.jpg": {
-  "source": "cp_421_001.jpg",
-  "tags": [
-   "PLANE",
-   "BW"
-  ],
-  "source_sha256": "4fa474a828aacc99edcce900fc2349d13a8a39bbe7c857b316eba8ee0037f357",
-  "note": "downscaled to 900 px (database attachment, read only)",
-  "size": [
-   654,
-   900
-  ]
- },
- "assets/src/3cc5009d99d6e79e.jpg": {
-  "source": "cp_421_001.jpg",
-  "tags": [],
-  "source_sha256": "3cc5009d99d6e79edb7d5cfdae530f01f8ea9411a6bfc2ab20b6876faffc4dbc",
-  "note": "downscaled to 900 px (database attachment, read only)",
-  "size": [
-   900,
-   506
-  ]
- },
  "assets/src/14b2b9c30da845eb.jpg": {
   "source": "cp_1084_001.jpg",
   "tags": [
@@ -1042,34 +947,6 @@
  "assets/frames/cp426_front1974_counts.jpg": {
   "source": "F:\\MOST\\output\\paridelska_street_claude_2026-10-29\\qa\\count_frames\\cp426_front1974_counts.jpg",
   "note": "count frame: house in a red frame, opening IDs"
- },
- "assets/houses/cp421_oblique.jpg": {
-  "source": "F:\\MOST\\output\\paridelska_street_claude_2026-10-29\\qa\\views_r1_421\\cp_421_G_r1_mat_roof_front_right.png",
-  "note": "QA render of cp_421_G_r1.blend, downscaled"
- },
- "assets/houses/cp421_front.jpg": {
-  "source": "F:\\MOST\\output\\paridelska_street_claude_2026-10-29\\qa\\views_r1_421\\cp_421_G_r1_mat_front.png",
-  "note": "QA render of cp_421_G_r1.blend, downscaled"
- },
- "assets/houses/cp421_clay.jpg": {
-  "source": "F:\\MOST\\output\\paridelska_street_claude_2026-10-29\\qa\\views_r1_421\\cp_421_G_r1_clay_roof_front_left.png",
-  "note": "QA render of cp_421_G_r1.blend, downscaled"
- },
- "assets/houses/cp421_qa_mat.jpg": {
-  "source": "F:\\MOST\\output\\paridelska_street_claude_2026-10-29\\qa\\views_r1_421\\sheet_421_r1_mat.jpg"
- },
- "assets/houses/cp421_qa_clay.jpg": {
-  "source": "F:\\MOST\\output\\paridelska_street_claude_2026-10-29\\qa\\views_r1_421\\sheet_421_r1_clay.jpg"
- },
- "assets/frames/cp421_front1925_counts.jpg": {
-  "source": "F:\\MOST\\output\\paridelska_street_claude_2026-10-29\\qa\\count_frames\\cp421_front1925_counts.jpg",
-  "note": "count frame: house in a red frame, opening IDs"
- },
- "models/cp421.glb": {
-  "source": "F:\\MOST\\output\\paridelska_street_claude_2026-10-29\\houses\\cp421\\r1\\cp_421_G_r1.glb",
-  "revision": "r1",
-  "note": "copy of the batch GLB (no packed images, material IDs only)",
-  "sha256": "57507594a0552f67f35548d74726fa889d5108e5c55882c8f56cbab1794bfcbd"
  },
  "assets/houses/cp1084_oblique.jpg": {
   "source": "F:\\MOST\\output\\paridelska_street_claude_2026-10-29\\qa\\views_r1_1084\\cp_1084_G_r1_mat_roof_front_right.png",
