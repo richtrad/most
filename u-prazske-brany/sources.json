@@ -2139,22 +2139,22 @@
   "sha256": "241b4d8201379e3ef8491a17de3806e4d3089281633ee2d1ee037726c6e93673"
  },
  "assets/houses/cp249_oblique.jpg": {
-  "source": "F:\\MOST\\output\\u_prazske_brany_street_claude_2026-10-23\\qa\\views_r1_249\\cp_249_G_r1_mat_roof_front_right.png",
-  "note": "QA render of cp_249_G_r1.blend, downscaled"
+  "source": "F:\\MOST\\output\\u_prazske_brany_street_claude_2026-10-23\\qa\\views_r2_249\\cp_249_G_r2_mat_roof_front_right.png",
+  "note": "QA render of cp_249_G_r2.blend, downscaled"
  },
  "assets/houses/cp249_front.jpg": {
-  "source": "F:\\MOST\\output\\u_prazske_brany_street_claude_2026-10-23\\qa\\views_r1_249\\cp_249_G_r1_mat_front.png",
-  "note": "QA render of cp_249_G_r1.blend, downscaled"
+  "source": "F:\\MOST\\output\\u_prazske_brany_street_claude_2026-10-23\\qa\\views_r2_249\\cp_249_G_r2_mat_front.png",
+  "note": "QA render of cp_249_G_r2.blend, downscaled"
  },
  "assets/houses/cp249_clay.jpg": {
-  "source": "F:\\MOST\\output\\u_prazske_brany_street_claude_2026-10-23\\qa\\views_r1_249\\cp_249_G_r1_clay_roof_front_left.png",
-  "note": "QA render of cp_249_G_r1.blend, downscaled"
+  "source": "F:\\MOST\\output\\u_prazske_brany_street_claude_2026-10-23\\qa\\views_r2_249\\cp_249_G_r2_clay_roof_front_left.png",
+  "note": "QA render of cp_249_G_r2.blend, downscaled"
  },
  "assets/houses/cp249_qa_mat.jpg": {
-  "source": "F:\\MOST\\output\\u_prazske_brany_street_claude_2026-10-23\\qa\\views_r1_249\\sheet_249_r1_mat.jpg"
+  "source": "F:\\MOST\\output\\u_prazske_brany_street_claude_2026-10-23\\qa\\views_r2_249\\sheet_249_r2_mat.jpg"
  },
  "assets/houses/cp249_qa_clay.jpg": {
-  "source": "F:\\MOST\\output\\u_prazske_brany_street_claude_2026-10-23\\qa\\views_r1_249\\sheet_249_r1_clay.jpg"
+  "source": "F:\\MOST\\output\\u_prazske_brany_street_claude_2026-10-23\\qa\\views_r2_249\\sheet_249_r2_clay.jpg"
  },
  "assets/houses/cp249_details.jpg": {
   "source": "F:\\MOST\\output\\u_prazske_brany_street_claude_2026-10-23\\qa\\views_r1_249\\sheet_249_r1_details.jpg"
@@ -2163,20 +2163,16 @@
   "source": "F:\\MOST\\output\\u_prazske_brany_street_claude_2026-10-23\\qa\\count_frames\\cp249_corner1974_west_counts.jpg",
   "note": "count frame: house in a red frame, opening IDs"
  },
- "assets/frames/cp249_novak1974_south_counts.jpg": {
-  "source": "F:\\MOST\\output\\u_prazske_brany_street_claude_2026-10-23\\qa\\count_frames\\cp249_novak1974_south_counts.jpg",
-  "note": "count frame: house in a red frame, opening IDs"
- },
  "models/cp249.glb": {
-  "source": "F:\\MOST\\output\\u_prazske_brany_street_claude_2026-10-23\\houses\\cp249\\r1\\cp_249_G_r1.glb",
-  "revision": "r1",
+  "source": "F:\\MOST\\output\\u_prazske_brany_street_claude_2026-10-23\\houses\\cp249\\r2\\cp_249_G_r2.glb",
+  "revision": "r2",
   "note": "copy of the batch GLB (no packed images, material IDs only)",
-  "sha256": "b1f64c90319beec7baa7d62173fca4a2d988804a059a2755dbc88a03b201eb6f"
+  "sha256": "4d22dbfdb30d01dff39ffd26588ccfa1aaef76f029057bed58a3406988c3d23a"
  },
  "models/u_prazske_brany_street.glb": {
   "source": "F:\\MOST\\output\\u_prazske_brany_street_claude_2026-10-23\\street_r1\\u_prazske_brany_street.glb",
   "note": "street assembly (assemble_street.py), no packed images",
-  "sha256": "738e0f9d17fcfe322814d394f90514d65e76a15f52859cd41724a77a66818851"
+  "sha256": "5fe322657f49e1a9af806258ec2cf00877fecd5f0a3e8f89f6a80bf4ce20db63"
  },
  "assets/renders/top_ortho_all.jpg": {
   "source": "F:\\MOST\\output\\u_prazske_brany_street_claude_2026-10-23\\street_r1\\renders\\top_ortho_all.png"
@@ -2216,5 +2212,9 @@
  },
  "assets/renders/street_level_from_square.jpg": {
   "source": "F:\\MOST\\output\\u_prazske_brany_street_claude_2026-10-23\\street_r1\\renders\\street_level_from_square.png"
+ },
+ "assets/frames/cp249_novak1974_south_r2_counts.jpg": {
+  "source": "F:\\MOST\\output\\u_prazske_brany_street_claude_2026-10-23\\qa\\count_frames\\cp249_novak1974_south_r2_counts.jpg",
+  "note": "count frame: house in a red frame, opening IDs"
  }
 }

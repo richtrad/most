@@ -1,18 +1,18 @@
 # Pařidelská (Paredler Straße): zpráva o 3D modelu ulice a jeho pramenech
 
-Projekt MOST, GRAFIT FIT ČVUT, 3. 11. 2026. Geometrie a stránka: Claude (Anthropic); textury doplňuje Codex. Web: https://grafitctu.github.io/most/paridelska/
+Projekt MOST, GRAFIT FIT ČVUT, 8. 12. 2026. Geometrie a stránka: Claude (Anthropic); textury doplňuje Codex. Web: https://richtrad.github.io/most/paridelska/
 
-Stav: ve 3D jsou 4 z 4 budov s půdorysem v GIS. Model ulice (GLB) je k dispozici.
+Stav: ve 3D jsou 3 z 3 budov s půdorysem v GIS. Model ulice (GLB) je k dispozici.
 
 ## Co kde stálo
 
-Poloha všech domů pochází z GIS vrstvy projektu, která je vektorizací historického plánu města Mostu z roku 1938. Ulice v ní vede jako Pařidelská (něm. Paredler Strasse) od jihozápadu (od U hřiště) k severovýchodu s 8 budovami: 4 s číslem popisným (421 a 1084 na severozápadní straně, 426 a 1425 na jihovýchodní) a 4 bez čísla na jihozápadním konci u hřiště. Liebknechtova ulice odbočuje k jihu hned za dvojvilou 426; za vilami vedla státní dráha, naproti přes silnici ležel Deutscher Sportplatz (situace 1922). Dál k severovýchodu ležel za silnicí důl Evžen (Ležáky II) s budovou 1084. Kliknutím na dům v mapě otevřete jeho stránku.
+Poloha všech domů pochází z GIS vrstvy projektu, která je vektorizací historického plánu města Mostu z roku 1938. Ulice v ní vede jako Pařidelská (něm. Paredler Strasse) od jihozápadu (od U hřiště) k severovýchodu s 8 budovami: 4 s číslem popisným (426 a 1425 na jihovýchodní straně, 1084 na severozápadní a budova 1573 se štítkem 421, která má na plánu 1938 číslo 461) a 4 bez čísla na jihozápadním konci u hřiště. Liebknechtova ulice odbočuje k jihu hned za dvojvilou 426; za vilami vedla státní dráha, naproti přes silnici ležel Deutscher Sportplatz (situace 1922). Dál k severovýchodu ležel za silnicí důl Evžen (Ležáky II) s budovou 1084. Kliknutím na dům v mapě otevřete jeho stránku.
 
-Půdorysy vil jsou v modelu podle kótovaných stavebních plánů (426: 27,00 × 12,35 m s rizalitem 0,8 m, 1922; 1425: 14,00 × 9,20 m, 1925) a jsou ukotvené na polygony GIS; u dvojvily 426 kreslí GIS čelo vystupující 2,1 m, které plán nezná. Domy 421 a 1084 mají půdorys přímo z GIS (viz [Rozpory](#rozpory)).
+Půdorysy vil jsou v modelu podle kótovaných stavebních plánů (426: 27,00 × 12,35 m s rizalitem 0,8 m, 1922; 1425: 14,00 × 9,20 m, 1925) a jsou ukotvené na polygony GIS; u dvojvily 426 kreslí GIS čelo vystupující 2,1 m, které plán nezná. Dům 1084 má půdorys přímo z GIS (viz [Rozpory](#rozpory)).
 
 ### Úseky ulice
 - JV · jihovýchodní strana (vily u Liebknechtovy a dráhy): 426, 1425
-- SZ · severozápadní strana (u hřiště): 421, 1084
+- SZ · severozápadní strana (u hřiště): 1084
 
 ### Databázová oblast „Pařidelská“ a co modelováno není
 
@@ -20,11 +20,12 @@ Oblast Pařidelská v databázi Libuše obsahuje při živém načtení 3. 11. 2
 
 | Čp. | Proč není modelován | Přílohy v databázi |
 |---|---|---|
+| 421 | Prachový mlýn stál podle adresáře 1932 (Pařidelská 21) a císařského otisku asi 815 m jinde a v 60. letech už nestál; budova GIS 1573 se štítkem 421 má na plánu 1938 číslo 461 a nemá pramen – model podle snímku ~1925 byl 8. 12. 2026 ze sestavy stažen (výzkum Codexu) | 8 |
 | 990 | dům u smaltovny Elisa (dříve Austria) vlevo u silnice, stál do likvidace Mostu; fotografie fasády při demolici existuje, ale GIS pro něj nemá půdorys | 6 |
 | 1124 | hospoda Austria u smaltovny, stála do likvidace Mostu; fotografie fasády existuje, bez půdorysu v GIS | 6 |
 | 1426 | štíhlý dům u cesty v areálu dolu Evžen, zbořen před rokem 1965; jen vzdálený snímek ~1960, bez půdorysu v GIS | 5 |
 | 522 | dům Tyršovy ulice (karty KSPPOP „Tyršova čp. 522“, v GIS pod Jahnovou 730 m odtud); na kartě ke snímku smaltovny jen zmíněn | 34 |
-| 509 | cihelna Berty Hinke – devět stavebních plánů (komíny, sušárny, pec), bez fotografie a bez čísla v GIS; průmyslový areál není modelován | 9 |
+| 509 | cihelna Berty Hinke (Pařidelská 5 podle adresáře 1932) – devět stavebních plánů (komíny, sušárny, pec), bez fotografie a bez čísla v GIS; průmyslový areál není modelován | 9 |
 
 ## Odkud jsou prameny
 
@@ -34,7 +35,7 @@ Obě vily mají kótované projekty mosteckého stavitele Ernsta Wettsteina pro 
 
 ### Fotodokumentace KSPPOP 1974 a Komplet Starý Most
 
-Fotografie z roku 1974 s kartami Krajského střediska státní památkové péče a ochrany přírody v Ústí nad Labem popisují stanoviště a sousedy: u dvojvily 426 uliční průčelí ve dvou záběrech („průčelí domu do ulice, pohled směrem od dráhy k rozcestí Liebknechtovy“), nádvorní stranu ve dvou polovinách a řadu dvojvil z Liebknechtovy; u vily 1425 průčelí z protější strany Pařidelské, nároží s Liebknechtovou a nádvorní stranu se vstupem. K oběma vilám patří náčrty střech KSPPOP a snímky z demolice. Soubor Komplet Starý Most přidává k domu 421 jediný snímek Prachového mlýna (~1925) a k domům 1084 a 1426 dva vzdálené pohledy na důl Evžen (~1960, ~1965). Cílová epocha modelu jsou 70. léta.
+Fotografie z roku 1974 s kartami Krajského střediska státní památkové péče a ochrany přírody v Ústí nad Labem popisují stanoviště a sousedy: u dvojvily 426 uliční průčelí ve dvou záběrech („průčelí domu do ulice, pohled směrem od dráhy k rozcestí Liebknechtovy“), nádvorní stranu ve dvou polovinách a řadu dvojvil z Liebknechtovy; u vily 1425 průčelí z protější strany Pařidelské, nároží s Liebknechtovou a nádvorní stranu se vstupem. K oběma vilám patří náčrty střech KSPPOP a snímky z demolice. Soubor Komplet Starý Most přidává k domům 1084 a 1426 dva vzdálené pohledy na důl Evžen (~1960, ~1965) a k číslu 421 jediný snímek Prachového mlýna (~1925), který podle výzkumu Codexu stál asi 815 m jinde. Cílová epocha modelu jsou 70. léta.
 
 ### Starší plány a cizí domy
 
@@ -50,19 +51,19 @@ Kolorované snímky a výřezy v databázi jsou rekonstrukce, ne prameny. O tvar
 
 ### GIS a terén
 
-Polohy a natočení domů jsou z GIS vrstvy (vektorizace plánu 1938, místní souřadnice). Půdorysy vil jsou z kótovaných plánů a kotvené na GIS polygony; u 426 GIS kreslí vystupující čelo 20,3 × 2,1 m, které plán nezná. Domy 421 a 1084 mají půdorys přímo z GIS. Výšky budov v GIS jsou jen náhodný zástupný údaj: výšky vil jsou z elevací a řezů 1922 a 1925 (projekt, ±0,6 m), u domu 421 z poměrů na snímku, u 1084 odhad. Terén je zatím plochý (z = 0 u všech domů); historický výškopis nebyl k dispozici.
+Polohy a natočení domů jsou z GIS vrstvy (vektorizace plánu 1938, místní souřadnice). Půdorysy vil jsou z kótovaných plánů a kotvené na GIS polygony; u 426 GIS kreslí vystupující čelo 20,3 × 2,1 m, které plán nezná. Dům 1084 má půdorys přímo z GIS. Výšky budov v GIS jsou jen náhodný zástupný údaj: výšky vil jsou z elevací a řezů 1922 a 1925 (projekt, ±0,6 m), u 1084 odhad. Terén je zatím plochý (z = 0 u všech domů); historický výškopis nebyl k dispozici.
 
 ## Jak vznikla geometrie
 
 - **Rešerše plánů.** Nejdříve jsme prohledali databázi: všech 590 příloh 36 struktur jsme otevřeli na kontaktních listech, karty jsme četli v plné velikosti a listy použité pro geometrii v plném rozlišení (titulek, datum, měřítko, stavebník, sousedé). Plány z let 1874–1897 u domu 426 a podklady ze Švermovy ulice u domu 421 patří jiným domům a byly vyřazeny.
 
-- **Identita a orientace domů.** Situační plánky z let 1922 a 1925 (silnice Brüx–Paredl, Liebknechtova, dráha, sportoviště), popisy stanovišť na kartách a GIS určují, že obě vily stojí na jihovýchodní straně silnice u odbočky Liebknechtovy: 426 blíž k městu, 1425 za ní. Štítové průčelí vily 1425 hledí do Pařidelské, vstup s vnějším schodištěm je na nádvorní straně; dvojvila 426 má průčelí do silnice a balkony dozadu k dráze. Dům 421 je podle karty Prachový mlýn „po pravé straně silnice naproti dolu Evžen“, dům 1084 budova dolu „bližší komína“.
+- **Identita a orientace domů.** Situační plánky z let 1922 a 1925 (silnice Brüx–Paredl, Liebknechtova, dráha, sportoviště), popisy stanovišť na kartách a GIS určují, že obě vily stojí na jihovýchodní straně silnice u odbočky Liebknechtovy: 426 blíž k městu, 1425 za ní. Štítové průčelí vily 1425 hledí do Pařidelské, vstup s vnějším schodištěm je na nádvorní straně; dvojvila 426 má průčelí do silnice a balkony dozadu k dráze. Dům 1084 je podle karty budova dolu „bližší komína“; číslo 421 na budově GIS 1573 je podle plánu 1938 omyl (461) a mlýn stál jinde.
 
-- **Fasáda jen z fotografie nebo plánu s domem v rámečku.** Na každém použitém snímku a elevaci je dům v červeném rámečku a každý otvor má ID (G okna přízemí, U okna patra, A podkrovní okna, D dveře, H vytahovací vikýř, B_ zadní fasáda, L_ a R_ křídla, N_ a S_ boční stěny). Počty otvorů z rámečků kontroluje brána proti plánu modelu; otvory, které pramen neukazuje, jsou přiznané hypotézy.
+- **Fasáda jen z fotografie nebo plánu s domem v rámečku.** Na každém použitém snímku a elevaci je dům v červeném rámečku a každý otvor má ID (G okna přízemí, U okna patra, A podkrovní okna, D dveře, B_ zadní fasáda, L_ a R_ křídla, N_ a S_ boční stěny). Počty otvorů z rámečků kontroluje brána proti plánu modelu; otvory, které pramen neukazuje, jsou přiznané hypotézy.
 
-- **Měřítko.** Výšky a šířky jsou z kótovaných plánů (426: elevace 1922 34,3 px/m a řez c–d; 1425: pohled a řez 1925), u fotografií poměry (zadní strana 426: 83 px/m; mlýn 421: ~135 px/m na líci). Kde se projekt liší od fotografie, model sleduje fotografii.
+- **Měřítko.** Výšky a šířky jsou z kótovaných plánů (426: elevace 1922 34,3 px/m a řez c–d; 1425: pohled a řez 1925), u fotografií poměry (zadní strana 426: 83 px/m). Kde se projekt liší od fotografie, model sleduje fotografii.
 
-- **Střecha.** Členění střech je z plánů krovu a podkroví a z náčrtů KSPPOP, sklony z řezů; střecha hotového modelu se změří ze sítě (426: hřeben 17,0 m, sklon 43,6°; 1425: hřeben 11,4 m; 421: hřeben 8,9 m).
+- **Střecha.** Členění střech je z plánů krovu a podkroví a z náčrtů KSPPOP, sklony z řezů; střecha hotového modelu se změří ze sítě (426: hřeben 17,0 m, sklon 43,6°; 1425: hřeben 11,4 m).
 
 - **Stavba v Blenderu.** Parametrický builder bez okna (`build_house_20261028.py`, týž jako u ulice U Pražské brány) vyrobí z `geometry_plan.json` BLEND a GLB. Otvory jsou skutečné niky, štít rizalitu a zadní štít 426 jsou vikýř a křídlo s vlastní zdí, balkony a schodiště jsou boxy, materiály jsou jen ID pro pozdější textury. Dům 1084 je jen objem s valbovou střechou.
 
@@ -74,11 +75,11 @@ Pracovní složka: F:\MOST\output\paridelska_street_claude_2026-10-29\ (domy, ko
 
 ## Rozpory a hypotézy
 
-- **421: Prachový mlýn a přenesené číslo.** Struktura 421 obsahuje dva domy: snímek Prachového mlýna na Pařidelské (~1925) a kartu KSPPOP s fasádou a náčrtem domu v ulici J. Švermy, na který bylo číslo po roce 1930 přeneseno, když mlýn zanikl při rozšiřování lomu dolu Evžen. Plán města 1938 (GIS) mlýn ještě vede, proto je v sestavě; stav v 60. letech není doložen a datum zániku neznáme. Model vychází z jediného snímku: pravá polovina průčelí (2 osy) a východní štít; levá polovina za stromem, vstup za sloupkem branky, boční a zadní stěny a výšky jsou hypotéza (štítek).
+- **421: číslo na cizí budově.** Struktura 421 obsahuje snímek Prachového mlýna (~1925) a podklady domu v ulici J. Švermy, na který bylo číslo po roce 1930 přeneseno. Výzkum Codexu (15. 11. 2026) zjistil, že budova GIS 1573, kterou GIS vede jako 421, nese na plánu města 1938 číslo 461; adresář 1932 vede 461 v Pařidelské 1 a mlýn 421 v Pařidelské 21 a místo mlýna u náhonu v císařském otisku leží asi 815 m odtud; na snímcích 1953 a 1964 mlýn nestojí. Model 421 podle snímku ~1925 byl proto 8. 12. 2026 ze sestavy stažen, budova 1573 zůstává jako šedý kontext bez pramene a kolize štítků 421/461 je předána správci GIS.
 
 - **1084: budova dolu z dálky.** Karty Komplet Starý Most přiřazují číslo 1084 stavbě „bližší komína“ v areálu dolu Evžen (Ležáky II); snímky z odvalu (~1960) a z náspu trati (~1965) ukazují důl z dálky a fasády nelze číst. Model je objemová hypotéza: půdorys GIS 2071, dvě podlaží, valbová střecha, bez otvorů (štítek). Které z budov na snímcích je 1084, zůstává otevřené.
 
-- **990 a 1124 u smaltovny, 1426 u dolu, 522 v Tyršově.** Podle karty k velmi starému pohledu na smaltovnu Elisa (dříve Austria) stály domy 1124 (hospoda Austria) a 990 vlevo u silnice „do celkové likvidace Mostu“ a mají fotografie fasád z demolice, ale GIS pro ně u ulice 56 nemá půdorys (náčrt je klade k dráze mimo osu ulice). Dům 1426 byl zbořen před rokem 1965 a půdorys nemá. Číslo 522 patří domu v Tyršově ulici (karty KSPPOP, GIS pod Jahnovou). Všechny jsou předány jako blocked.
+- **990 a 1124 u smaltovny, 1426 u dolu, 522 v Tyršově.** Podle karty k velmi starému pohledu na smaltovnu Elisa (dříve Austria) stály domy 1124 (hospoda Austria) a 990 vlevo u silnice „do celkové likvidace Mostu“ a mají fotografie fasád z demolice; adresář 1932 vede u obou Franzisku Dittrichovou, hostinskou (Codex RQ-PAR-03). GIS pro ně u ulice 56 nemá půdorys; čtyři budovy bez čísla u hřiště jsou podle plánu 1938 městská cihelna (Städt. Ziegelei), ne tyto domy. Dům 1426 byl zbořen před rokem 1965 a půdorys nemá. Číslo 522 patří domu v Tyršově ulici (karty KSPPOP, GIS pod Jahnovou). Všechny jsou předány jako blocked.
 
 - **1425: kam hledí štít a kde je vstup.** Plán z roku 1925 kreslí průčelí s tympanonem a vstup s vnějším schodištěm na protilehlých stranách. Karty KSPPOP popisují snímek průčelí „z protější strany Pařidelské“ a snímek vstupu jako „nádvorní stranu“: model proto staví štít do ulice (severozápad) a vstup dozadu (jihovýchod).
 
@@ -86,9 +87,9 @@ Pracovní složka: F:\MOST\output\paridelska_street_claude_2026-10-29\ (domy, ko
 
 - **426: půdorys GIS proti plánu.** GIS kreslí uliční čelo 20,3 m vystupující o 2,1 m, plán z roku 1922 kótuje 27,00 × 12,35 m s rizalitem 10,45 m vystupujícím 0,8 m. Model drží plán a je ukotven na zadní hranu GIS polygonu; kanonický GIS zůstává beze změny.
 
-- **Výšky z plánů a snímků.** Římsa 426 je 10,0 m a hřeben 17,0 m podle elevace a řezu c–d (±0,6 m); u 1425 římsa 7,1 m, vrchol štítu 9,5 m a hřeben 11,4 m podle pohledu a řezu 1925 (±0,3 m); u 421 okap 5,6 m a hřeben 8,9 m z poměrů na snímku (±0,4 m); u 1084 odhad.
+- **Výšky z plánů a snímků.** Římsa 426 je 10,0 m a hřeben 17,0 m podle elevace a řezu c–d (±0,6 m); u 1425 římsa 7,1 m, vrchol štítu 9,5 m a hřeben 11,4 m podle pohledu a řezu 1925 (±0,3 m); u 1084 odhad.
 
-- **Boční stěny** vil mají okna podle půdorysů; žádná fotografie je neukazuje celé. Zadní přístavky 1425 v GIS polygonu a podkrovní okna zadní strany 426 nejsou modelovány; lizény, šambrány, okenice, oválné okénko a kartuše zadního štítu jsou textura. Polovalby mlýna 421 builder nemá – štíty jsou plné.
+- **Boční stěny** vil mají okna podle půdorysů; žádná fotografie je neukazuje celé. Zadní přístavky 1425 v GIS polygonu a podkrovní okna zadní strany 426 nejsou modelovány; lizény, šambrány, okenice, oválné okénko a kartuše zadního štítu jsou textura.
 
 - **Terén** je plochý (z = 0 u všech domů), ačkoli silnice k Pařidlům stoupá podél dráhy; historický výškopis nebyl k dispozici.
 
@@ -113,7 +114,6 @@ Případy, kdy si prameny odporují (plán proti fotografii, GIS proti plánu, c
 |---|---|---|---|---|---|---|---|---|
 | 426 | JV | dvojvila Theresia Tiefbau-Gewerkschaft s rizalitem a štítem (1922) | – | 2 + podkroví | 27,0 × 10,0 | r1 | 45 | bez textur (částečně hypotéza – jen prosté materiály) |
 | 1425 | JV | vila Theresia Tiefbau-Gewerkschaft s tympanonem (1925) | – | 2 | 14,0 × 7,1 | r1 | 24 | zatím bez textur |
-| 421 | SZ | bývalý „Prachový mlýn“, dům doložený jediným snímkem (~1925) | částečně hypotéza | 2 | 12,5 × 5,5 | r1 | 8 | bez textur (částečně hypotéza – jen prosté materiály) |
 | 1084 | SZ | budova dolu Evžen (Ležáky II), objemová hypotéza | hypotéza | 2 (odhad) | 15,1 × 7,0 | r1 | 8 | bez textur (hypotéza – jen prosté materiály) |
 
 ## Domy jednotlivě
@@ -208,27 +208,6 @@ Případy, kdy si prameny odporují (plán proti fotografii, GIS proti plánu, c
 | cp_1425_003.jpg | plán / výkres | 78bbfa815962 |
 | cp_1425_004.jpg | plán / výkres | a3237c10c82b |
 | cp_1425_005.jpg | plán / výkres | c01423ab4f23 |
-
-### Čp. 421: bývalý „Prachový mlýn“, dům doložený jediným snímkem (~1925)
-
-> **Upozornění – částečně hypotéza:** Dům je doložen jediným snímkem z doby kolem roku 1925 (pravá polovina průčelí a východní štít); levá polovina, ostatní strany a výšky jsou hypotéza. Stav v 60. letech není doložen – podle karty mlýn zanikl při rozšiřování lomu.
-
-- Budova GIS 1573 na severozápadní straně silnice naproti dolu Evžen, před drážním podjezdem: tzv. Prachový mlýn (Pulvermühle), v době snímku kolem roku 1925 už přestavěný na byty. Podle karty Komplet Starý Most zanikl při rozšiřování povrchového lomu dolu (později Ležáky II) a jeho číslo bylo po roce 1930 přeneseno na přestavbu vedle hostince Bílý Beránek v ulici J. Švermy; karta KSPPOP s fasádou a náčrt 421/5 u Švermovy patří tomu pozdějšímu domu. Plán města 1938 (GIS) dům na Pařidelské ještě vede.
-- Prameny: fotografie Okresního muzea ~1925 (jediný snímek domu) s kartou Komplet Starý Most, GIS půdorys 1573 (12,5 × 9,5 m); karta KSPPOP 10.243, fotografie fasády a náčrt u Švermovy = pozdější dům téhož čísla (nepoužito)
-- Střecha: sedlová s polovalbami podle snímku (východní štít s malou valbou), hřeben podél průčelí, sklon ~35°, vytahovací vikýř, komín na hřebeni
-- GIS budova 1573 (popisek 421); geometrie revize r1, 176 polygonů.
-- Hypotézy: jediný snímek je z doby kolem roku 1925; stav v 60. letech není doložen (mlýn zanikl při rozšiřování lomu, datum neznámé); na snímku je jen pravá polovina průčelí (2 osy) a východní štít; levá polovina za stromem a kůlnou: okno a vstupní dveře za sloupkem branky jsou hypotéza; výšky z poměrů na snímku (okap 5,6 m, hřeben 8,9 m) ±0,4 m; boční a zadní stěny bez otvorů; polovalby builder nemá – štíty jsou plné; kůlna před domem a budova vlevo nejsou modelovány
-
-| Příloha | Typ | SHA-256 (12 znaků) |
-|---|---|---|
-| cp_421_001.jpg | odvozenina bez tagu (kolorovaná / výřez / FRONT) | f6b366085459 |
-| cp_421_001.jpg | fotografie | 45355e765bcc |
-| cp_421_001.jpg | odvozenina bez tagu (kolorovaná / výřez / FRONT) | d08129257474 |
-| cp_421_001.jpg | archivní karta | af92604a2bd0 |
-| cp_421_001.jpg | archivní karta | 52d6bb1ad703 |
-| cp_421_001.jpg | fotografie | 441e66a3fa80 |
-| cp_421_001.jpg | plán / výkres | 4fa474a828aa |
-| cp_421_001.jpg | odvozenina bez tagu (kolorovaná / výřez / FRONT) | 3cc5009d99d6 |
 
 ### Čp. 1084: budova dolu Evžen (Ležáky II), objemová hypotéza
 
